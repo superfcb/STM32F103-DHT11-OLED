@@ -1,0 +1,21 @@
+# Keil MDK build output
+Project/Objects/*
+!Project/Objects/.gitkeep
+Project/Listings/*
+!Project/Listings/.gitkeep
+
+# Keil MDK generated / local settings
+Project/DebugConfig/
+Project/*.uvguix.*
+Project/*.uvguix
+Project/*.uvoptx.bak
+Project/*.cprj
+Project/EventRecorderStub.scvd
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
